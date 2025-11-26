@@ -1,0 +1,27 @@
+{
+    "containerConfigurations": [
+        {
+            "name": "default",
+            "artifacts": [
+                {
+                    "type": "url",
+                    "name": "Tasklet Mobile WMS",
+                    "url": "https://mobilewmsapps.blob.core.windows.net/mobilewms/latest/Mobile_WMS_250.zip?sv=2021-10-04&st=2024-11-15T13%3A05%3A04Z&se=2050-11-16T13%3A05%3A00Z&sr=b&sp=r&sig=RqEOtg6I5uALDS1VbI4uqPXLQ7%2BJo9MUuFtw2ASHNi8%3D",
+                    "target": "app"
+                }
+            ]
+        },
+        {
+            "name": "current",
+            "inheritFromWorkflow": "Test Current"
+        },
+        {
+            "name": "NextMajor",
+            "inheritFromWorkflow": "Test Next Major"
+        },
+        {
+            "name": "NextMinor",
+            "inheritFromWorkflow": "Test Next Minor"
+        }
+    ]
+}

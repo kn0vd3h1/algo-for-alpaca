@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/AL-Go-Actions/v8.0/.Modules/settings.schema.json",
+  "type": "PTE",
+  "templateUrl": "https://github.com/microsoft/AL-Go-PTE@main",
+  "templateSha": "359d32d051a800d7e28c3a0f97a724b16aed403b",
+  "useCompilerFolder": true,
+  "doNotRemovePackagesFolderIfExists": true,
+  "runs-on": "ubuntu-latest",
+  "shell": "pwsh",
+  "githubRunner": "ubuntu-latest",
+  "githubRunnerShell": "pwsh",
+  "artifact": "////latest",
+  "cacheImageName": "",
+  "unusedALGoSystemFiles": [
+    "ImportTestToolkitToBcContainer.ps1",
+    "PublishBcContainerApp.ps1"
+  ]
+}
